@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore cosmetics and daily essentials with Jiangxi Zirun Health Management Consulting Co., Ltd.">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>ZIRUN | Cosmetics &amp; Daily Essentials</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="catalog.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Zirun home"><span class="brand-mark" aria-hidden="true"></span>ZIRUN</a>
+      <nav aria-label="Main navigation">
+        <a href="#collection" data-category="cosmetics">Cosmetics</a>
+        <a href="#collection" data-category="essentials">Daily Essentials</a>
+        <a href="#about">About</a>
+      </nav>
+      <button class="header-action" id="open-cart" type="button" aria-haspopup="dialog">Cart <span id="cart-count">0</span></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <img class="hero-image" src="assets/hero.webp" alt="" fetchpriority="high">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span>COSMETICS &amp; DAILY ESSENTIALS</p>
+          <h1 id="headline">Everyday care,<br><em>beautifully simple.</em></h1>
+          <p class="hero-description">Explore beauty and everyday essentials, from your morning skincare routine to the little things you reach for at home.</p>
+          <a class="button light" href="#collection" data-category="all">Explore the Collection</a>
+        </div>
+      </div>
+    </section>
+    <section class="wrap collection" id="collection" aria-labelledby="collection-title">
+      <div class="collection-heading">
+        <div><p class="eyebrow"><span></span>THE ZIRUN COLLECTION</p><h2 id="collection-title">Discover the collection</h2></div>
+        <p>Sample prices in USD.</p>
+      </div>
+      <div class="collection-toolbar">
+        <div class="filters" role="group" aria-label="Filter collection">
+          <button type="button" data-category="all" aria-pressed="true">All Products</button>
+          <button type="button" data-category="cosmetics" aria-pressed="false">Cosmetics</button>
+          <button type="button" data-category="essentials" aria-pressed="false">Daily Essentials</button>
+        </div>
+        <p class="item-count" aria-live="polite"></p>
+      </div>
+      <div class="product-grid" id="products"></div>
+      <noscript><p>Cosmetics include skincare and lip color. Daily essentials include cotton towels, hand wash and travel accessories.</p></noscript>
+      <p class="sample-note">Product names and images are illustrative.</p>
+      <p class="cart-feedback" id="cart-feedback" role="status"></p>
+    </section>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="wrap about-inner">
+        <div class="about-title"><p class="eyebrow"><span></span>ABOUT THE COMPANY</p><h2 id="about-title">About Zirun</h2></div>
+        <div class="about-copy"><h3>Jiangxi Zirun Health Management Consulting Co., Ltd.</h3><p>Our business covers cosmetics and daily-use products. Explore the collection for an introduction to both categories.</p><a class="button outline" href="#collection" data-category="all">Browse Products</a></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><a class="brand" href="#top" aria-label="Zirun home"><span class="brand-mark" aria-hidden="true"></span>ZIRUN</a><p>© Jiangxi Zirun Health Management Consulting Co., Ltd.</p><a href="#top">Back to top</a></div></footer>
+  <dialog id="product-dialog" aria-labelledby="detail-name">
+    <div class="detail">
+      <button class="close" type="button" aria-label="Close product details">×</button>
+      <img id="detail-image" alt="">
+      <div class="detail-copy">
+        <p class="eyebrow" id="detail-category"></p>
+        <h2 id="detail-name"></h2>
+        <p class="product-price" id="detail-price"></p>
+        <p id="detail-description"></p>
+        <p class="sample-note">Illustrative product and sample price in USD.</p>
+        <button class="button add-to-cart" id="detail-add" type="button">Add to Cart</button>
+        <p class="detail-feedback" id="detail-feedback" role="status"></p>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+    <div class="cart-panel">
+      <button class="close" id="close-cart" type="button" aria-label="Close cart" autofocus>×</button>
+      <h2 id="cart-title">Your Cart</h2>
+      <p id="cart-empty">Your cart is empty.</p>
+      <ul id="cart-items" class="cart-items" aria-label="Cart items"></ul>
+      <div class="cart-checkout">
+        <p class="cart-subtotal"><span>Sample subtotal (USD)</span> <strong id="cart-subtotal" aria-live="polite">$0.00</strong></p>
+        <p id="payment-status">Online payments are currently unavailable.</p>
+        <button class="paypal-button" type="button" disabled aria-describedby="payment-status">Pay with PayPal</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
